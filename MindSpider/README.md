@@ -212,7 +212,7 @@ O MindSpider funciona como componente central do BettaFish. Clone o projeto prin
 
 ```bash
 git clone --recurse-submodules https://github.com/666ghj/BettaFish.git
-cd BettaFish/MindSpider
+cd arckhe-bettafish/MindSpider
 ```
 
 **Opçêo 2: Complementar após já ter clonado o projeto principal**
@@ -399,7 +399,7 @@ uv run main.py --deep-sentiment --platforms zhihu --test
 
 ### Outros Problemas
 
-https://github.com/666ghj/BettaFish/issues/185
+https://github.com/666ghj/arckhe-bettafish/issues/185
 
 ### Ajuste de Parâmetros de Coleta
 

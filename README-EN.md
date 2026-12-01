@@ -7,13 +7,13 @@
 <a href="https://aihubmix.com/?aff=8Ds9" target="_blank"><img src="./static/image/logo_aihubmix.png" alt="666ghj%2FBettaFish | Trendshift" height="40"/></a>&ensp;
 <a href="https://open.anspire.cn/?share_code=3E1FUOUH" target="_blank"><img src="./static/image/logo_anspire.png" alt="666ghj%2FBettaFish | Trendshift" height="40"/></a>
 
-[![GitHub Stars](https://img.shields.io/github/stars/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/stargazers)
-[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/watchers)
-[![GitHub Forks](https://img.shields.io/github/forks/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/network)
-[![GitHub Issues](https://img.shields.io/github/issues/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/pulls)
+[![GitHub Stars](https://img.shields.io/github/stars/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/stargazers)
+[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/watchers)
+[![GitHub Forks](https://img.shields.io/github/forks/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/network)
+[![GitHub Issues](https://img.shields.io/github/issues/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/pulls)
 
-[![GitHub License](https://img.shields.io/github/license/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/blob/main/LICENSE)
+[![GitHub License](https://img.shields.io/github/license/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/blob/main/LICENSE)
 [![Version](https://img.shields.io/badge/version-v1.2.1-green.svg?style=flat-square)](https://github.com/666ghj/BettaFish)
 [![Docker](https://img.shields.io/badge/Docker-Build-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/)
 
@@ -111,7 +111,7 @@ Anspire Open is a leading infrastructure provider for the agent era. We offer de
 ### Project Code Structure Tree
 
 ```
-BettaFish/
+arckhe-bettafish/
 ├── QueryEngine/                            # Domestic and international news breadth search Agent
 │   ├── agent.py                            # Agent main logic, coordinates search and analysis workflow
 │   ├── llms/                               # LLM interface wrapper
@@ -748,11 +748,11 @@ This project is licensed under the [GPL-2.0 License](LICENSE). Please see the LI
 
 ### Get Help
 
-  FAQ: https://github.com/666ghj/BettaFish/issues/185
+  FAQ: https://github.com/666ghj/arckhe-bettafish/issues/185
 
 - **Project Homepage**: [GitHub Repository](https://github.com/666ghj/BettaFish)
-- **Issue Reporting**: [Issues Page](https://github.com/666ghj/BettaFish/issues)
-- **Feature Requests**: [Discussions Page](https://github.com/666ghj/BettaFish/discussions)
+- **Issue Reporting**: [Issues Page](https://github.com/666ghj/arckhe-bettafish/issues)
+- **Feature Requests**: [Discussions Page](https://github.com/666ghj/arckhe-bettafish/discussions)
 
 ### Contact Information
 
@@ -769,7 +769,7 @@ This project is licensed under the [GPL-2.0 License](LICENSE). Please see the LI
 
 Thanks to these excellent contributors:
 
-[![Contributors](https://contrib.rocks/image?repo=666ghj/BettaFish)](https://github.com/666ghj/BettaFish/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=666ghj/BettaFish)](https://github.com/666ghj/arckhe-bettafish/graphs/contributors)
 
 ## 🌟 Join Our Official Community
 

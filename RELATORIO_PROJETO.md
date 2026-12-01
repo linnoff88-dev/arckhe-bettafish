@@ -229,7 +229,7 @@ Firecrawl foi descartado (bloqueia redes sociais). LinkedIn nêÂ£o recomenda
 ## 7. Estrutura de arquivos modificados
 
 ```
-BettaFish/
+arckhe-bettafish/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md                    # Traduzido + seêÂ§êÂ£o de infraestrutura
 ê¢âÅê¢ââ¬ê¢ââ¬ RELATORIO_PROJETO.md         # Este documento
 ê¢âÅê¢ââ¬ê¢ââ¬ .env.example                 # Traduzido

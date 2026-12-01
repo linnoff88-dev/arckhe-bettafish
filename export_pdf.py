@@ -32,7 +32,7 @@ def export_pdf(ir_file_path):
 
         # Determinar nome do arquivo de saida
         topic = document_ir.get('metadata', {}).get('topic', 'report')
-        output_dir = Path('/Users/mayiding/Desktop/GitMy/BettaFish/final_reports/pdf')
+        output_dir = Path('/Users/mayiding/Desktop/GitMy/arckhe-bettafish/final_reports/pdf')
         output_dir.mkdir(parents=True, exist_ok=True)
 
         pdf_filename = f"report_{topic}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.pdf"
@@ -57,7 +57,7 @@ def export_pdf(ir_file_path):
 
 if __name__ == "__main__":
     # Usar o arquivo de relatorio mais recente
-    latest_report = "/Users/mayiding/Desktop/GitMy/BettaFish/final_reports/ir/report_ir_人工智能行情发展走势_20251119_235407.json"
+    latest_report = "/Users/mayiding/Desktop/GitMy/arckhe-bettafish/final_reports/ir/report_ir_人工智能行情发展走势_20251119_235407.json"
 
     if os.path.exists(latest_report):
         print("="*50)

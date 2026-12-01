@@ -7,13 +7,13 @@
 <a href="https://aihubmix.com/?aff=8Ds9" target="_blank"><img src="./static/image/logo_aihubmix.png" alt="666ghj%2FBettaFish | Trendshift" height="40"/></a>&ensp;
 <a href="https://open.anspire.cn/?share_code=3E1FUOUH" target="_blank"><img src="./static/image/logo_anspire.png" alt="666ghj%2FBettaFish | Trendshift" height="40"/></a>
 
-[![GitHub Stars](https://img.shields.io/github/stars/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/stargazers)
-[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/watchers)
-[![GitHub Forks](https://img.shields.io/github/forks/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/network)
-[![GitHub Issues](https://img.shields.io/github/issues/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/pulls)
+[![GitHub Stars](https://img.shields.io/github/stars/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/stargazers)
+[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/watchers)
+[![GitHub Forks](https://img.shields.io/github/forks/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/network)
+[![GitHub Issues](https://img.shields.io/github/issues/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/pulls)
 
-[![GitHub License](https://img.shields.io/github/license/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/BettaFish/blob/main/LICENSE)
+[![GitHub License](https://img.shields.io/github/license/666ghj/BettaFish?style=flat-square)](https://github.com/666ghj/arckhe-bettafish/blob/main/LICENSE)
 [![Version](https://img.shields.io/badge/version-v1.2.1-green.svg?style=flat-square)](https://github.com/666ghj/BettaFish)
 [![Docker](https://img.shields.io/badge/Docker-Build-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/)
 
@@ -128,7 +128,7 @@ A Plataforma Aberta Anspire (Anspire Open) êÂ© um provedor lêÂ­der de 
 ### Estrutura de CêÂ³digo do Projeto
 
 ```
-BettaFish/
+arckhe-bettafish/
 ê¢âÅê¢ââ¬ê¢ââ¬ QueryEngine/                            # Agent de busca ampla de notêÂ­cias nacionais e internacionais
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ agent.py                            # LêÂ³gica principal do Agent, coordena fluxo de busca e anêÂ¡lise
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ llms/                               # Encapsulamento de interface LLM
@@ -769,11 +769,11 @@ Este projeto êÂ© licenciado sob a [LicenêÂ§a GPL-2.0](LICENSE). Para i
 
 ### Obter Ajuda
 
-Perguntas frequentes: https://github.com/666ghj/BettaFish/issues/185
+Perguntas frequentes: https://github.com/666ghj/arckhe-bettafish/issues/185
 
 - **PêÂ¡gina do Projeto**: [RepositêÂ³rio GitHub](https://github.com/666ghj/BettaFish)
-- **Reportar Problemas**: [PêÂ¡gina de Issues](https://github.com/666ghj/BettaFish/issues)
-- **SugestêÂµes de Funcionalidades**: [PêÂ¡gina de Discussions](https://github.com/666ghj/BettaFish/discussions)
+- **Reportar Problemas**: [PêÂ¡gina de Issues](https://github.com/666ghj/arckhe-bettafish/issues)
+- **SugestêÂµes de Funcionalidades**: [PêÂ¡gina de Discussions](https://github.com/666ghj/arckhe-bettafish/discussions)
 
 ### InformaêÂ§êÂµes de Contato
 
@@ -790,7 +790,7 @@ Perguntas frequentes: https://github.com/666ghj/BettaFish/issues/185
 
 Agradecemos aos seguintes excelentes contribuidores:
 
-[![Contributors](https://contrib.rocks/image?repo=666ghj/BettaFish)](https://github.com/666ghj/BettaFish/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=666ghj/BettaFish)](https://github.com/666ghj/arckhe-bettafish/graphs/contributors)
 
 ## ê°Å¸ÅÅ¸ Junte-se ao Grupo Oficial de ComunicaêÂ§êÂ£o
 
