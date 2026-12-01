@@ -256,17 +256,17 @@ build/
 public/build/
 
 # 图片和媒体文件 (大型)
-# *.png
+# # *.png
 # *.jpg
 # *.jpeg
 # *.gif
 # *.bmp
-# *.ico
+# # *.ico
 # *.svg
-# !docs/static/images/*.png
+# !docs/static/images/# *.png
 # !docs/static/images/*.jpg
 # !docs/static/images/*.jpeg
-# !UIexample/*.png
+# !UIexample/# *.png
 
 # VitePress 缓存
 docs/.vitepress/cache
