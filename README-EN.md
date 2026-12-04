@@ -35,7 +35,7 @@
 
 > Betta is a small yet combative and beautiful fish, symbolizing "small but powerful, fearless of challenges".
 
-See the system-generated research report on "Wuhan University Public Opinion": [In-depth Analysis Report on Wuhan University's Brand Reputation](./final_reports/final_report__20250827_131630.html)
+See the system-generated research report on "Wuhan University Public Opinion": [In-depth Analysis Report on Wuhan University's Brand Reputation](https://linnoff88-dev.github.io/arckhe-bettafish/)
 
 See a complete system run example on "Wuhan University Public Opinion": [Video - In-depth Analysis Report on Wuhan University's Brand Reputation](https://www.bilibili.com/video/BV1TH1WBxEWN/?vd_source=da3512187e242ce17dceee4c537ec7a6#reply279744466833)
 
@@ -348,7 +348,7 @@ uv venv --python 3.11 # Create Python 3.11 environment
 
 ### 2. Install System Dependencies for PDF Export (Optional)
 
-This section contains detailed configuration instructions:[Configure the dependencies](./static/Partial%20README%20for%20PDF%20Exporting/README-EN.md)
+This section contains detailed configuration instructions:[Configure the dependencies](https://linnoff88-dev.github.io/arckhe-bettafish/)
 
 ### 3. Install Dependencies
 

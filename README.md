@@ -32,7 +32,7 @@
 > |-----------|-----------|
 > | [Relatório Completo do Projeto](./RELATORIO_PROJETO.md) | Tudo sobre o que foi feito, arquitetura, configuração, uso e plano de evolução |
 > | [Configuração Rápida](#%EF%B8%8F-infraestrutura-para-deploy) | Como subir o sistema com Docker + Ollama |
-> | [.env.example](./.env.example) | Modelo de configuração com todas as variáveis documentadas |
+> | [.env.example](https://linnoff88-dev.github.io/arckhe-bettafish/) | Modelo de configuração com todas as variáveis documentadas |
 >
 > **Destaques desta versão:**
 > - Interface, logs e prompts 100% em português
@@ -54,7 +54,7 @@
 
 > "WeiYu" é um trocadilho em chinês que soa como "peixinho". BettaFish é um peixe de corpo muito pequeno, mas extremamente combativo e bonito, simbolizando "pequeno mas poderoso, sem medo de desafios"
 
-Veja o relatório de pesquisa gerado pelo sistema usando "opinião pública da Universidade de Wuhan" como exemplo: [Relatório de Análise Aprofundada da Reputação da Marca da Universidade de Wuhan](./final_reports/final_report__20250827_131630.html)
+Veja o relatório de pesquisa gerado pelo sistema usando "opinião pública da Universidade de Wuhan" como exemplo: [Relatório de Análise Aprofundada da Reputação da Marca da Universidade de Wuhan](https://linnoff88-dev.github.io/arckhe-bettafish/)
 
 Veja o vídeo de uma execução completa do sistema usando "opinião pública da Universidade de Wuhan" como exemplo: [Vídeo - Relatório de Análise Aprofundada da Reputação da Marca da Universidade de Wuhan](https://www.bilibili.com/video/BV1TH1WBxEWN/?vd_source=da3512187e242ce17dceee4c537ec7a6#reply279744466833)
 
@@ -371,7 +371,7 @@ uv venv --python 3.11 # Criar ambiente 3.11
 
 ### 2. Instalar Dependências do Sistema para Exportação PDF (Opcional)
 
-Há instruções detalhadas de configuração nesta parte: [Configurar dependências necessárias](./static/Partial%20README%20for%20PDF%20Exporting/README.md)
+Há instruções detalhadas de configuração nesta parte: [Configurar dependências necessárias](https://linnoff88-dev.github.io/arckhe-bettafish/)
 
 ### 3. Instalar Pacotes de Dependências
 
