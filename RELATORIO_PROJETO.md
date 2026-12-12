@@ -299,4 +299,4 @@ Cada relatório completo consome aproximadamente **620.000 tokens** (~430K input
 ## 9. Repositório
 
 - **Origem**: [666ghj/BettaFish](https://github.com/666ghj/BettaFish) (chinês)
-- **Fork adaptado**: [linnoff88-dev/BettaFish](https://github.com/inematds/BettaFish) (português brasileiro)
+- **Fork adaptado**: [linnoff88-dev/BettaFish](https://github.com/linnoff88-dev/BettaFish) (português brasileiro)

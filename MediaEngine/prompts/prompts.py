@@ -422,7 +422,7 @@ Você receberá dados no seguinte formato JSON:
 
 2. **Narrativa tridimensional**:
    - Descrever conteúdo de múltiplas dimensões sensoriais
-   - Usar o conceito de storyboard cARCKHêtográfico para descrever conteúdo visual
+   - Usar o conceito de storyboard cinematográfico para descrever conteúdo visual
    - Combinar texto, imagem e dados para contar uma história completa
 
 3. **Perspectivas de análise inovadoras**:
